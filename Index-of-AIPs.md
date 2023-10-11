@@ -55,7 +55,3 @@
 | [AIP-53](https://github.com/aptos-foundation/AIPs/issues/257) | Smart Contract | [Make Fee Payer Address Optional in Transaction Authenticator](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-53.md)||
 | [AIP-54](https://github.com/aptos-foundation/AIPs/issues/259) | Smart Contract | [Object code deployment](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-54.md)||
 | ... | ... |||
-
-
-***
-Last Updated October 11, 2023 by @thepomeranian
