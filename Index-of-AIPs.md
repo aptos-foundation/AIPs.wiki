@@ -14,7 +14,7 @@
 | [AIP-11](https://github.com/aptos-foundation/AIPs/issues/31) | Smart Contract | [Digital Assets: Tokens as Objects](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-11.md) | Standard |
 |[AIP-12](https://github.com/aptos-foundation/AIPs/issues/50) | Smart Contract | [Multisig Accounts v2](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-12.md) | Standard |
 | [AIP-13](https://github.com/aptos-foundation/AIPs/issues/24) | Smart Contract | [Coin Standard Improvements](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-13.md) | Standard |
-| [AIP-14] | Framework | [Update vesting contract](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-14.md) | Standard |
+| AIP-14 | Framework | [Update vesting contract](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-14.md) | Standard |
 | [AIP-15](https://github.com/aptos-foundation/AIPs/issues/28) | Smart Contract | [Update and rename token_standard_reserved_properties](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-15.md) | Standard |
 | [AIP-16](https://github.com/aptos-foundation/AIPs/issues/57) | Cryptography | [New cryptography natives for hashing and MultiEd25519 PK validation](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-16.md) | Standard |
 | [AIP-17](https://github.com/aptos-foundation/AIPs/issues/79) | Blockchain | [Reducing Execution Costs by Decoupling Transaction Storage and Execution Charges](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-17.md) | Standard |
