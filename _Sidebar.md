@@ -1,1 +1,1 @@
-* Index of AIPs
+* [Index of AIPs](https://github.com/aptos-foundation/AIPs/wiki/Index-of-AIPs)
