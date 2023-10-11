@@ -46,14 +46,16 @@
 | [AIP 43](https://github.com/aptos-foundation/AIPs/issues/209) | Framework | [Parallelize Digital Assets (Token V2) minting/burning](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-43.md) | Standard | Draft |
 | [AIP 44](https://github.com/aptos-foundation/AIPs/issues/200) | Core | [Module Events](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-44.md) | Standard | Draft |
 | [AIP 46](https://github.com/aptos-foundation/AIPs/issues/222) | Framework | [New modules for ElGamal, Pedersen and Bulletproofs over Ristretto255](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-46.md) | Standard | Draft |
+| [AIP-47] | ... ||||
+| [AIP-48] | ... ||||
 | ... | ... ||||
 | ... | ... ||||
 | ... | ... ||||
 
 
-[AIP-47 Aggregators V2](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-47.md)
+[ Aggregators V2](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-47.md)
 
-[AIP-48 Allow direct commission change vesting contract]()
+[ Allow direct commission change vesting contract]()
 [AIP-49](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-48.md)
 
 [AIP-50 secp256k1 ECDSA for Transaction Authentication](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-49.md)
