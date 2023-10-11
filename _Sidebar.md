@@ -1,8 +1,8 @@
 - Index of AIPs
- - [AIP-0 | Aptos Improvement Proposals](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-0.md)
- - [AIP-1 | Proposer selection improvements](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-1.md)
- - [AIP-2 Multiple Token Changes](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-2.md)
- - [AIP-3 Multi-step Governance Proposal](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-3.md)
+> - [AIP-0 | Aptos Improvement Proposals](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-0.md)
+> - [AIP-1 | Proposer selection improvements](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-1.md)
+> - [AIP-2 Multiple Token Changes](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-2.md)
+> - [AIP-3 Multi-step Governance Proposal](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-3.md)
 
 [AIP-4 Update Simple Map To Save Gas](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-4.md)
 
