@@ -50,7 +50,7 @@
 | [AIP-48](https://github.com/aptos-foundation/AIPs/issues/237) | Governance |[Allow direct commission change vesting contract](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-48.md)||
 | [AIP-49](https://github.com/aptos-foundation/AIPs/issues/247) | Cryptography |[`secp256k1` ECDSA for Transaction Authentication](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-49.md)||
 | [AIP-50](https://github.com/aptos-foundation/AIPs/issues/249) | Governance | [Change Commission rates in delegation pools](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-50.md)||
-| [AIP-51](https://github.com/aptos-foundation/AIPs/issues/251) | Smart Contract |[Automated Account Creation for Sponsored Transactions](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-51.md)||
+| [AIP-51](https://github.com/aptos-foundation/AIPs/issues/251) | Governance |[Changing beneficiaries for operators](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-51.md)||
 | [AIP-52](https://github.com/aptos-foundation/AIPs/issues/258) | Smart Contract |[Automated Account Creation for Sponsored Transactions](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-52.md)||
 | [AIP-53](https://github.com/aptos-foundation/AIPs/issues/257) | Smart Contract | [Make Fee Payer Address Optional in Transaction Authenticator](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-53.md)||
 | [AIP-54](https://github.com/aptos-foundation/AIPs/issues/259) | Smart Contract | [Object code deployment](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-54.md)||
