@@ -1,6 +1,6 @@
 
 | Number | Layer | Title  | Author |
-|:---|:---|:---|:---|:---|
+|:---|:---|:---|:---|
 | AIP-0 | | [Aptos Improvement Proposals](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-0.md) | - |
 | [AIP-1](https://github.com/aptos-foundation/AIPs/issues/9) | Core | [Proposer selection improvements](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-1.md) | Standard |
 | [AIP-2](https://github.com/aptos-foundation/AIPs/issues/2) | Smart Contract | [Multiple Token Changes](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-2.md) | Standard |
