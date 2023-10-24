@@ -40,18 +40,18 @@
 | [AIP-37](https://github.com/aptos-foundation/AIPs/issues/160)| Blockchain | [Filter duplicate transactions within a block](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-37.md) | Standard |
 | [AIP-38](https://github.com/aptos-foundation/AIPs/issues/163)| Gas | [Deprecate Storage Gas Curves](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-38.md) | Standard |
 | [AIP-39](https://github.com/aptos-foundation/AIPs/issues/173)| Gas | [Separate gas payer](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-39.md) | Standard |
-| [AIP-40](https://github.com/aptos-foundation/AIPs/issues/178)| Smart Contract | [Address Standard v1](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-40.md) | Standard |
+| [AIP-40](https://github.com/aptos-foundation/AIPs/issues/178)| DevEx | [Address Standard v1](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-40.md) | Standard |
 | [AIP-41](https://github.com/aptos-foundation/AIPs/issues/185)| Cryptography | [Move APIs for randomness generation](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-41.md) | Standard |
 | [AIP-42](https://github.com/aptos-foundation/AIPs/issues/193) | DevEx | [Aptos TypeScript SDK V2](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-42.md) | Standard |
 | [AIP-43](https://github.com/aptos-foundation/AIPs/issues/209) | Smart Contract | [Parallelize Digital Assets (Token V2) minting/burning](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-43.md) | Standard |
 | [AIP-44](https://github.com/aptos-foundation/AIPs/issues/200) | Smart Contract | [Module Events](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-44.md) | Standard |
 | [AIP-46](https://github.com/aptos-foundation/AIPs/issues/222) | Cryptography | [New modules for ElGamal, Pedersen and Bulletproofs over Ristretto255](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-46.md) | Standard |
-| [AIP-47](https://github.com/aptos-foundation/AIPs/issues/226) | Blockchain |[Aggregators V2](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-47.md)||
-| [AIP-48](https://github.com/aptos-foundation/AIPs/issues/237) | Governance |[Allow direct commission change vesting contract](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-48.md)||
+| [AIP-47](https://github.com/aptos-foundation/AIPs/issues/226) | Core |[Aggregators V2](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-47.md)||
+| [AIP-48](https://github.com/aptos-foundation/AIPs/issues/237) | Smart Contract |[Allow direct commission change vesting contract](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-48.md)||
 | [AIP-49](https://github.com/aptos-foundation/AIPs/issues/247) | Cryptography |[`secp256k1` ECDSA for Transaction Authentication](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-49.md)||
-| [AIP-50](https://github.com/aptos-foundation/AIPs/issues/249) | Governance | [Change Commission rates in delegation pools](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-50.md)||
-| [AIP-51](https://github.com/aptos-foundation/AIPs/issues/251) | Governance |[Changing beneficiaries for operators](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-51.md)||
-| [AIP-52](https://github.com/aptos-foundation/AIPs/issues/258) | Smart Contract |[Automated Account Creation for Sponsored Transactions](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-52.md)||
-| [AIP-53](https://github.com/aptos-foundation/AIPs/issues/257) | Smart Contract | [Make Fee Payer Address Optional in Transaction Authenticator](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-53.md)||
+| [AIP-50](https://github.com/aptos-foundation/AIPs/issues/249) | Smart Contract | [Change Commission rates in delegation pools](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-50.md)||
+| [AIP-51](https://github.com/aptos-foundation/AIPs/issues/251) | Smart Contract |[Changing beneficiaries for operators](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-51.md)||
+| [AIP-52](https://github.com/aptos-foundation/AIPs/issues/258) | Core |[Automated Account Creation for Sponsored Transactions](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-52.md)||
+| [AIP-53](https://github.com/aptos-foundation/AIPs/issues/257) | Core | [Make Fee Payer Address Optional in Transaction Authenticator](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-53.md)||
 | [AIP-54](https://github.com/aptos-foundation/AIPs/issues/259) | Smart Contract | [Object code deployment](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-54.md)||
 | ... | ... |||
