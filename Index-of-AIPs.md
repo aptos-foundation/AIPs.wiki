@@ -54,4 +54,5 @@
 | [AIP-52](https://github.com/aptos-foundation/AIPs/issues/258) | Core |[Automated Account Creation for Sponsored Transactions](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-52.md)||
 | [AIP-53](https://github.com/aptos-foundation/AIPs/issues/257) | Core | [Make Fee Payer Address Optional in Transaction Authenticator](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-53.md)||
 | [AIP-54](https://github.com/aptos-foundation/AIPs/issues/259) | Smart Contract | [Object code deployment](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-54.md)||
+| [AIP-55](https://github.com/aptos-foundation/AIPs/issues/267) | Smart Contract | [Generalize Transaction Authentication and Support Arbitrary K-of-N MultiKey Accounts](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-55.md)||
 | ... | ... |||
