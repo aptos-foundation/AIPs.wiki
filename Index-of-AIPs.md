@@ -3,7 +3,7 @@
 | AIP-0 | | [Aptos Improvement Proposals](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-0.md) | - |
 | [AIP-1](https://github.com/aptos-foundation/AIPs/issues/9) | Core | [Proposer selection improvements](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-1.md) | Standard |
 | [AIP-2](https://github.com/aptos-foundation/AIPs/issues/2) | Smart Contract | [Multiple Token Changes](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-2.md) | Standard |
-| [AIP-3](https://github.com/aptos-foundation/AIPs/issues/3) | Governance | [Multi-step Governance Proposal](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-3.md) | Standard | 
+| [AIP-3](https://github.com/aptos-foundation/AIPs/issues/3) | Smart Contract | [Multi-step Governance Proposal](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-3.md) | Standard | 
 | [AIP-4](https://github.com/aptos-foundation/AIPs/issues/15) | Gas | [Update Simple Map To Save Gas](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-4.md) | Standard | 
 | [AIP-5](https://github.com/aptos-foundation/AIPs/issues/18) | | Soulbound and Freezing Token Standard  | |
 | [AIP-6](https://github.com/aptos-foundation/AIPs/issues/20) | Governance| [Delegation pool for node operators](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-6.md) | Standard | 
@@ -17,7 +17,7 @@
 | AIP-14 | Framework | [Update vesting contract](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-14.md) | Standard |
 | [AIP-15](https://github.com/aptos-foundation/AIPs/issues/28) | Smart Contract | [Update and rename token_standard_reserved_properties](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-15.md) | Standard |
 | [AIP-16](https://github.com/aptos-foundation/AIPs/issues/57) | Cryptography | [New cryptography natives for hashing and MultiEd25519 PK validation](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-16.md) | Standard |
-| [AIP-17](https://github.com/aptos-foundation/AIPs/issues/79) | Blockchain | [Reducing Execution Costs by Decoupling Transaction Storage and Execution Charges](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-17.md) | Standard |
+| [AIP-17](https://github.com/aptos-foundation/AIPs/issues/79) | Gas | [Reducing Execution Costs by Decoupling Transaction Storage and Execution Charges](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-17.md) | Standard |
 | [AIP-18](https://github.com/aptos-foundation/AIPs/issues/82) | Smart Contract | [Introducing SmartVector and SmartTable to apto_std](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-18.md) | Standard |
 | [AIP-19](https://github.com/aptos-foundation/AIPs/issues/85) | Governance | [Enable updating commission_percentage in staking_contract module](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-19.md) | Standard |
 | [AIP-20](https://github.com/aptos-foundation/AIPs/issues/94) | Cryptography | [Generic Cryptography Algebra and BLS12-381 Implementation](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-20.md) | Standard |
@@ -32,7 +32,7 @@
 | [AIP-29](https://github.com/aptos-foundation/AIPs/issues/118) | Blockchain | [Peer monitoring service](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-29.md) | Informational |
 | [AIP-30](https://github.com/aptos-foundation/AIPs/issues/119) | Governance | [Implement decrease in staking rewards](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-30.md) | Standard |
 | [AIP-31](https://github.com/aptos-foundation/AIPs/issues/121) | Governance | [Allowlisting for delegation pool](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-31.md) | Standard |
-| [AIP-32](https://github.com/aptos-foundation/AIPs/issues/127) | Storage | [Storage Deletion Refund](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-32.md) | Standard |
+| [AIP-32](https://github.com/aptos-foundation/AIPs/issues/127) | Gas | [Storage Deletion Refund](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-32.md) | Standard |
 | [AIP-33](https://github.com/aptos-foundation/AIPs/issues/132) | Gas | [Block Gas Limit](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-33.md) | Standard |
 | [AIP-34](https://github.com/aptos-foundation/AIPs/issues/134)| Gas | [Unit Gas Price Estimation](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-34.md) | Standard |
 | [AIP-35](https://github.com/aptos-foundation/AIPs/issues/144)| Smart Contract | [Charging Invariant Violation Errors](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-35.md) | Standard |
