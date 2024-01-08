@@ -16,7 +16,7 @@
 | [AIP-13](https://github.com/aptos-foundation/AIPs/issues/24) | Smart Contract | [Coin Standard Improvements](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-13.md) | movekevin |
 | AIP-14 | Framework | [Update vesting contract](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-14.md) | movekevin |
 | [AIP-15](https://github.com/aptos-foundation/AIPs/issues/28) | Smart Contract | [Update and rename token_standard_reserved_properties](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-15.md) | areshand |
-| [AIP-16](https://github.com/aptos-foundation/AIPs/issues/57) | Cryptography | [New cryptography natives for hashing and MultiEd25519 PK validation](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-16.md) | Alin Tomescu <alin@aptoslabs.com> |
+| [AIP-16](https://github.com/aptos-foundation/AIPs/issues/57) | Cryptography | [New cryptography natives for hashing and MultiEd25519 PK validation](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-16.md) | Alin Tomescu (alin@aptoslabs.com) |
 | [AIP-17](https://github.com/aptos-foundation/AIPs/issues/79) | Gas | [Reducing Execution Costs by Decoupling Transaction Storage and Execution Charges](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-17.md) | msmouse, vgao1996, davidiw |
 | [AIP-18](https://github.com/aptos-foundation/AIPs/issues/82) | Smart Contract | [Introducing SmartVector and SmartTable to apto_std](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-18.md) | Standard |
 | [AIP-19](https://github.com/aptos-foundation/AIPs/issues/85) | Governance | [Enable updating commission_percentage in staking_contract module](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-19.md) | michelle-aptos, gerben-stavenga |
