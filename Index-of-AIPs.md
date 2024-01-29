@@ -56,4 +56,5 @@
 | [AIP-53](https://github.com/aptos-foundation/AIPs/issues/257) | Core | [Make Fee Payer Address Optional in Transaction Authenticator](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-53.md)| davidiw |
 | [AIP-54](https://github.com/aptos-foundation/AIPs/issues/259) | Smart Contract | [Object code deployment](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-54.md)| movekevin, xbtmatt |
 | [AIP-55](https://github.com/aptos-foundation/AIPs/issues/267) | Smart Contract | [Generalize Transaction Authentication and Support Arbitrary K-of-N MultiKey Accounts](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-55.md)| davidiw, hariria |
+| [AIP-61](https://github.com/aptos-foundation/AIPs/issues/297) | Standard (Core, Framework) | [OpenID blockchain (OIDB) accounts](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-61.md)| alinush |
 | ... | ... |||
