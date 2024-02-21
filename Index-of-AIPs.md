@@ -62,9 +62,11 @@
 | [AIP-59](https://github.com/aptos-foundation/AIPs/issues/291) | Gas | [Storage IO Gas Adjustments](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-59.md)| msmouse |
 | [AIP-60](https://github.com/aptos-foundation/AIPs/issues/298) | Gas | [Improve fairness of shared computation resources](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-60.md)| igor-aptos, vgao1996 |
 | [AIP-61](https://github.com/aptos-foundation/AIPs/issues/297) | Blockchain | [OpenID blockchain (OIDB) accounts](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-61.md)| alinush |
-| [AIP-62](https://github.com/aptos-foundation/AIPs/issues/297) | Devex | [Wallet Standard](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-62.md)| 0xmaayan, hardsetting, NorbertBodziony |
-| [AIP-63](https://github.com/aptos-foundation/AIPs/issues/297) | Smart Contract | [Coin to Fungible Asset Migration](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-63.md)| lightmark, davidiw, movekevin |
-| [AIP-64](https://github.com/aptos-foundation/AIPs/issues/297) | Blockchain | [Validator Transaction Type](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-64.md)| zhoujun@aptoslabs.com, daniel@aptoslabs.com |
-| [AIP-65](https://github.com/aptos-foundation/AIPs/issues/297) | Gas | [Storage Fee for State Bytes refundable](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-65.md)| msmouse |
-| [AIP-66](https://github.com/aptos-foundation/AIPs/issues/297) | Cryptography | [Passkey Accounts](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-66.md)| hariria |
+| [AIP-62](https://github.com/aptos-foundation/AIPs/issues/306) | Devex | [Wallet Standard](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-62.md)| 0xmaayan, hardsetting, NorbertBodziony |
+| [AIP-63](https://github.com/aptos-foundation/AIPs/issues/326) | Smart Contract | [Coin to Fungible Asset Migration](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-63.md)| lightmark, davidiw, movekevin |
+| [AIP-64](https://github.com/aptos-foundation/AIPs/issues/327) | Blockchain | [Validator Transaction Type](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-64.md)| zhoujun@aptoslabs.com, daniel@aptoslabs.com |
+| [AIP-65](https://github.com/aptos-foundation/AIPs/issues/328) | Gas | [Storage Fee for State Bytes refundable](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-65.md)| msmouse |
+| [AIP-66](https://github.com/aptos-foundation/AIPs/issues/322) | Cryptography | [Passkey Accounts](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-66.md)| hariria |
+| [AIP-67](https://github.com/aptos-foundation/AIPs/issues/331) | Cryptography | [Native Consensus for JSON Web Key (JWK)](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-67.md)| Zhoujun Ma (zhoujun@aptoslabs.com) |
+| [AIP-68](https://github.com/aptos-foundation/AIPs/issues/333) | Blockchain | [Reordering transactions in a block for fairness](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-68.md)| igor-aptos |
 | ... | ... |||
