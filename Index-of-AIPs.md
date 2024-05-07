@@ -41,7 +41,7 @@
 | [AIP-38](https://github.com/aptos-foundation/AIPs/issues/163)| Gas | [Deprecate Storage Gas Curves](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-38.md) | msmouse |
 | [AIP-39](https://github.com/aptos-foundation/AIPs/issues/173)| Gas | [Separate gas payer](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-39.md) | gerben-stavenga, movekevin, davidiw, kslee8224, neoul, styner32 |
 | [AIP-40](https://github.com/aptos-foundation/AIPs/issues/178)| DevEx | [Address Standard v1](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-40.md) | banool |
-| [AIP-41](https://github.com/aptos-foundation/AIPs/issues/185)| Cryptography | [Move APIs for randomness generation](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-41.md) | Alin Tomescu (alin@aptoslabs.com) |
+| [AIP-41](https://github.com/aptos-foundation/AIPs/issues/185)| Cryptography | [Move APIs for public randomness generation](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-41.md) | Alin Tomescu (alin@aptoslabs.com) |
 | [AIP-42](https://github.com/aptos-foundation/AIPs/issues/193) | DevEx | [Aptos TypeScript SDK V2](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-42.md) | 0xmaayan |
 | [AIP-43](https://github.com/aptos-foundation/AIPs/issues/209) | Smart Contract | [Parallelize Digital Assets (Token V2) minting/burning](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-43.md) | igor-aptos (https://github.com/igor-aptos), vusirikala (https://github.com/vusirikala) |
 | [AIP-44](https://github.com/aptos-foundation/AIPs/issues/200) | Smart Contract | [Module Events](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-44.md) | lightmark |
