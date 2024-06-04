@@ -83,5 +83,8 @@
 | [AIP-80](https://github.com/aptos-foundation/AIPs/issues/405) | Ecosystem | [Standardize Private Keys](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-80.md)| Greg Nazario - greg@aptoslabs.com |
 | [AIP-81](https://github.com/aptos-foundation/AIPs/issues/419) | Cryptography | [Pepper service for keyless accounts](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-81.md)| Zhoujun Ma (zhoujun@aptoslabs.com) |
 | [AIP-82](https://github.com/aptos-foundation/AIPs/issues/XXX) | Smart Contract | [Transaction context extension](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-82.md)| junkil-park (https://github.com/junkil-park), lightmark (https://github.com/lightmark), movekevin (https://github.com/movekevin) |
+| [AIP-83](https://github.com/aptos-foundation/AIPs/issues/421) | Framework | [Framework-level Untransferable Fungible Asset Stores](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-83.md)| davidiw |
+| [AIP-84](https://github.com/aptos-foundation/AIPs/issues/427) | Gas | [Improving Gas Coverage](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-84.md)| vgao1996 |
+| [AIP-85](https://github.com/aptos-foundation/AIPs/issues/441) | Framework | [Improve APT FA performance](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-85.md)| igor-aptos |
 | [AIP-XX](https://github.com/aptos-foundation/AIPs/issues/XXX) | Category | [Title](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-XX.md)| AIP Author |
 | ... | ... |||
