@@ -89,5 +89,7 @@
 | [AIP-86](https://github.com/aptos-foundation/AIPs/issues/437) | Cryptography | [BN254 elliptic curve arithmetic in Move](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-86.md)| alinush |
 | [AIP-87](https://github.com/aptos-foundation/AIPs/issues/447) | Blockchain | [Introduce native API to evaluate aggregator value is greater or equal to given amount](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-87.md)| igor-aptos |
 | [AIP-88](https://github.com/aptos-foundation/AIPs/issues/456) | Blockchain | [BlockEpilogue to replace StateCheckpoint transaction](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-88.md)| igor-aptos |
+| [AIP-89](https://github.com/aptos-foundation/AIPs/issues/451) | Blockchain | [Consensus Latency Reduction using Order Votes](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-89.md)| Satya Vusirikala, Daniel Xiang, Zekun Li |
+| [AIP-90](https://github.com/aptos-foundation/AIPs/issues/453) | Framework | [Add Apple as a supported OIDC provider](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-90.md)| Alin Tomescu (alin@aptoslabs.com) |
 | [AIP-XX](https://github.com/aptos-foundation/AIPs/issues/XXX) | Category | [Title](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-XX.md)| AIP Author |
 | ... | ... |||
