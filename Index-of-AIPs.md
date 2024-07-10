@@ -61,7 +61,7 @@
 | [AIP-58](https://github.com/aptos-foundation/AIPs/issues/286) | Gas | [Gas Schedule Adjustments](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-58.md)| igor-aptos, vgao1996 |
 | [AIP-59](https://github.com/aptos-foundation/AIPs/issues/291) | Gas | [Storage IO Gas Adjustments](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-59.md)| msmouse |
 | [AIP-60](https://github.com/aptos-foundation/AIPs/issues/298) | Gas | [Improve fairness of shared computation resources](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-60.md)| igor-aptos, vgao1996 |
-| [AIP-61](https://github.com/aptos-foundation/AIPs/issues/297) | Blockchain | [OpenID blockchain (OIDB) accounts](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-61.md)| alinush |
+| [AIP-61](https://github.com/aptos-foundation/AIPs/issues/297) | Blockchain | [Keyless accounts](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-61.md)| alinush |
 | [AIP-62](https://github.com/aptos-foundation/AIPs/issues/306) | Devex | [Wallet Standard](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-62.md)| 0xmaayan, hardsetting, NorbertBodziony |
 | [AIP-63](https://github.com/aptos-foundation/AIPs/issues/326) | Smart Contract | [Coin to Fungible Asset Migration](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-63.md)| lightmark, davidiw, movekevin |
 | [AIP-64](https://github.com/aptos-foundation/AIPs/issues/327) | Blockchain | [Validator Transaction Type](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-64.md)| zhoujun@aptoslabs.com, daniel@aptoslabs.com |
