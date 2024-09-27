@@ -100,5 +100,6 @@
 | [AIP-97](https://github.com/aptos-foundation/AIPs/issues/501) | Blockchain | [Storage Format Change](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-97.md)| grao1991 |
 | [AIP-98](https://github.com/aptos-foundation/AIPs/issues/502) | Governance | [Reduce minimal stake required to submit governance proposal from 10M to 1M](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-98.md)| sherry-x |
 | [AIP-99](https://github.com/aptos-foundation/AIPs/issues/503) | Smart Contract | [Disable Safe Burn of User-Owned Objects](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-99.md)| gregnazario (greg@aptoslabs.com) |
+| [AIP-100](https://github.com/aptos-foundation/AIPs/issues/498) | Framework | [Private Entry Function for Multisig Account Creation](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-100.md)| yeptos (https://github.com/yeptos), gregnazario (https://github.com/gregnazario) |
 | [AIP-XX](https://github.com/aptos-foundation/AIPs/issues/XXX) | Category | [Title](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-XX.md)| AIP Author |
 | ... | ... |||
