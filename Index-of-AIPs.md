@@ -101,5 +101,7 @@
 | [AIP-98](https://github.com/aptos-foundation/AIPs/issues/502) | Governance | [Reduce minimal stake required to submit governance proposal from 10M to 1M](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-98.md)| sherry-x |
 | [AIP-99](https://github.com/aptos-foundation/AIPs/issues/503) | Smart Contract | [Disable Safe Burn of User-Owned Objects](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-99.md)| gregnazario (greg@aptoslabs.com) |
 | [AIP-100](https://github.com/aptos-foundation/AIPs/issues/498) | Framework | [Private Entry Function for Multisig Account Creation](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-100.md)| yeptos (https://github.com/yeptos), gregnazario (https://github.com/gregnazario) |
+| [AIP-101](https://github.com/aptos-foundation/AIPs/issues/515) | Framework | [Safe onchain key rotation address mapping for standard accounts](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-101.md)| Alex Kahn |
+| [AIP-102](https://github.com/aptos-foundation/AIPs/issues/520) | Framework | [Dynamic Transaction Composer](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-102.md)| runtian-zhou |
 | [AIP-XX](https://github.com/aptos-foundation/AIPs/issues/XXX) | Category | [Title](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-XX.md)| AIP Author |
 | ... | ... |||
