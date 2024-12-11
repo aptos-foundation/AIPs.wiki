@@ -103,5 +103,11 @@
 | [AIP-100](https://github.com/aptos-foundation/AIPs/issues/498) | Framework | [Private Entry Function for Multisig Account Creation](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-100.md)| yeptos (https://github.com/yeptos), gregnazario (https://github.com/gregnazario) |
 | [AIP-101](https://github.com/aptos-foundation/AIPs/issues/515) | Framework | [Safe onchain key rotation address mapping for standard accounts](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-101.md)| Alex Kahn |
 | [AIP-102](https://github.com/aptos-foundation/AIPs/issues/520) | Framework | [Dynamic Transaction Composer](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-102.md)| runtian-zhou |
+| [AIP-103](https://github.com/aptos-foundation/AIPs/issues/527) | Framework | [Permissioned Signer](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-103.md)| runtian-zhou wrwg igor-aptos davidiw lightmark |
+| [AIP-104](https://github.com/aptos-foundation/AIPs/issues/513) | Framework | [Account Abstraction](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-104.md)| lightmark |
+| [AIP-105](https://github.com/aptos-foundation/AIPs/issues/529) | Framework | [Value manipulation move stdlib native utilities](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-105.md)| igor-aptos |
+| [AIP-106](https://github.com/aptos-foundation/AIPs/issues/532) | Informational | [Optimistic Quorum Store](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-106.md)| ibalajiarun, zekun000, sasha8 |
+| [AIP-107](https://github.com/aptos-foundation/AIPs/issues/533) | Core | [New Loader and Code Cache for Move VM](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-107.md)| George Mitenkov (george@aptoslabs.com) |
+| [AIP-108](https://github.com/aptos-foundation/AIPs/issues/541) | Framework | [Enable interoperability for Federated Keyless Accounts for the same issuer (user-pool/tenant)](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-108.md)| Oliver He (oliver.he@aptoslabs.com) |
 | [AIP-XX](https://github.com/aptos-foundation/AIPs/issues/XXX) | Category | [Title](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-XX.md)| AIP Author |
 | ... | ... |||
