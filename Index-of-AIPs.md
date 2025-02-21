@@ -109,5 +109,11 @@
 | [AIP-106](https://github.com/aptos-foundation/AIPs/issues/532) | Informational | [Optimistic Quorum Store](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-106.md)| ibalajiarun, zekun000, sasha8 |
 | [AIP-107](https://github.com/aptos-foundation/AIPs/issues/533) | Core | [New Loader and Code Cache for Move VM](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-107.md)| George Mitenkov (george@aptoslabs.com) |
 | [AIP-108](https://github.com/aptos-foundation/AIPs/issues/541) | Framework | [Enable interoperability for Federated Keyless Accounts for the same issuer (user-pool/tenant)](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-108.md)| Oliver He (oliver.he@aptoslabs.com) |
+| [AIP-109](https://github.com/aptos-foundation/AIPs/issues/545) | Framework | [Hide Unwanted Soulbound Objects](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-109.md)| gregnazario |
+| [AIP-110](https://github.com/aptos-foundation/AIPs/issues/551) | Governance | [Lower the Threshold for Passing a Governance Proposal from 400M APT to 300M APT](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-110.md)| sherry-x |
+| [AIP-111](https://github.com/aptos-foundation/AIPs/issues/555) | Blockchain | [Transaction Execution Replay Backward Compatibility Policy](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-111.md)| sherry-x |
+| [AIP-112](https://github.com/aptos-foundation/AIPs/issues/562) | Standard Language | [Function Values in the Move VM](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-112.md)| Wolfgang Grieskamp |
+| [AIP-113](https://github.com/aptos-foundation/AIPs/issues/563) | Framework | [Domain-based Account Abstraction](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-113.md)| igor-aptos, lightmark |
+| [AIP-114](https://github.com/aptos-foundation/AIPs/issues/564) | Framework | [Increase Coin Symbol Byte Length](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-114.md)| gregnazario |
 | [AIP-XX](https://github.com/aptos-foundation/AIPs/issues/XXX) | Category | [Title](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-XX.md)| AIP Author |
 | ... | ... |||
